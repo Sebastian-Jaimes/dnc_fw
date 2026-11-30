@@ -1,0 +1,26 @@
+# ESP-IDF
+build/
+managed_components/
+sdkconfig.old
+dependencies.lock
+
+# STM32CubeIDE
+Debug/
+Release/
+.settings/
+*.launch
+
+# Compilados
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# Secretos de dispositivo
+secrets.h
+*.pem
+*.key
+
+.vscode/
+.DS_Store
