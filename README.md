@@ -25,3 +25,6 @@ Sin código todavía (fase 7). Herramientas: STM32CubeMX (toolchain CMake) + VS 
 ## Documentación
 - `CHANGELOG.md`: revisiones y versiones liberadas.
 - `docs/decisions.md`: decisiones de diseño.
+
+## Licencia
+MIT, ver [LICENSE](LICENSE).
